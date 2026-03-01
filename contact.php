@@ -250,6 +250,36 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         </div>
                     </div>
                 </div>
+            </div>
+            
+                    </div>
+        
+        <!-- Additional Info Section -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title mb-4">
+                            <i class="fas fa-info-circle me-2 text-primary"></i>Other Ways to Reach Us
+                        </h5>
+                        <div class="row">
+                            <div class="col-md-4 mb-3">
+                                <h6><i class="fas fa-envelope me-2 text-primary"></i>Email</h6>
+                                <p class="text-muted">support@s3digital.com</p>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <h6><i class="fas fa-phone me-2 text-primary"></i>Phone</h6>
+                                <p class="text-muted">+1-800-S3-DIGITAL</p>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <h6><i class="fas fa-clock me-2 text-primary"></i>Hours</h6>
+                                <p class="text-muted">Mon-Fri: 9AM-6PM EST</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
 
             </div>
         </div>
@@ -267,5 +297,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <script src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/6.4.2/mdb.min.js"></script>
     <script src="assets/js/script.js"></script>
     <script src="assets/js/dark-mode.js"></script>
+    
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="<?php echo bin2hex(random_bytes(32)); ?>">
 </body>
 </html>

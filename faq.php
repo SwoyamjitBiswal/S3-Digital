@@ -58,6 +58,7 @@ foreach ($faq_items as $item) {
                     <li class="nav-item"><a class="nav-link" href="products.php">Products</a></li>
                     <li class="nav-item"><a class="nav-link" href="categories.php">Categories</a></li>
                     <li class="nav-item"><a class="nav-link active" href="faq.php">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="chat.php">AI Chat</a></li>
                     <li class="nav-item"><a class="nav-link" href="contact.php">Contact</a></li>
                 </ul>
 

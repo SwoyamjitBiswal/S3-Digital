@@ -86,6 +86,7 @@ while ($row = mysqli_fetch_assoc($result)) {
                     <li class="nav-item"><a class="nav-link" href="products.php">Products</a></li>
                     <li class="nav-item"><a class="nav-link" href="categories.php">Categories</a></li>
                     <li class="nav-item"><a class="nav-link" href="faq.php">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="chat.php">AI Chat</a></li>
                     <li class="nav-item"><a class="nav-link" href="contact.php">Contact</a></li>
                 </ul>
 
@@ -136,6 +137,9 @@ while ($row = mysqli_fetch_assoc($result)) {
             </a>
             <a href="faq.php" class="d-block py-2 text-decoration-none text-dark">
                 <i class="fas fa-question-circle me-2"></i>FAQ
+            </a>
+            <a href="chat.php" class="d-block py-2 text-decoration-none text-primary">
+                <i class="fas fa-robot me-2"></i>AI Chat
             </a>
             <a href="contact.php" class="d-block py-2 text-decoration-none text-dark">
                 <i class="fas fa-envelope me-2"></i>Contact
@@ -327,6 +331,7 @@ while ($row = mysqli_fetch_assoc($result)) {
                     <ul class="list-unstyled">
                         <li><a href="products.php" class="text-white-50">Products</a></li>
                         <li><a href="faq.php" class="text-white-50">FAQ</a></li>
+                        <li><a href="chat.php" class="text-white-50">AI Chat</a></li>
                         <li><a href="contact.php" class="text-white-50">Contact</a></li>
                         <li><a href="terms.php" class="text-white-50">Terms & Conditions</a></li>
                     </ul>

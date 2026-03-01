@@ -1,0 +1,9 @@
+{"timestamp":"2026-03-01 15:26:34","session_id":"chat_1772374068343_0pcmijmoq","message":"Show me popular products","intent":"product_search","confidence":0.8,"response_time":0}
+{"timestamp":"2026-03-01 15:26:40","session_id":"chat_1772374068343_0pcmijmoq","message":"hii","intent":"general","confidence":0.7,"response_time":0}
+{"timestamp":"2026-03-01 15:26:48","session_id":"chat_1772374068343_0pcmijmoq","message":"yes please","intent":"general","confidence":0.7,"response_time":0}
+{"timestamp":"2026-03-01 15:27:01","session_id":"full_1772375215650_0cjqnmg70","message":"hii","intent":"general","confidence":0.7,"response_time":0}
+{"timestamp":"2026-03-01 15:27:15","session_id":"full_1772375215650_0cjqnmg70","message":"customer support","intent":"support","confidence":0.9,"response_time":0}
+{"timestamp":"2026-03-01 15:27:24","session_id":"full_1772375215650_0cjqnmg70","message":"payment","intent":"payment","confidence":0.8,"response_time":0}
+{"timestamp":"2026-03-01 15:27:34","session_id":"full_1772375215650_0cjqnmg70","message":"can i get it free","intent":"general","confidence":0.7,"response_time":0}
+{"timestamp":"2026-03-01 15:33:53","session_id":"full_1772375627525_wb2ru16v3","message":"Tell me about your products","intent":"product_search","confidence":0.8,"response_time":0}
+{"timestamp":"2026-03-01 15:34:09","session_id":"full_1772375627525_wb2ru16v3","message":"i want a book","intent":"general","confidence":0.7,"response_time":0}

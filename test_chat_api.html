@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chat API Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .test-result { margin: 10px 0; padding: 10px; border-radius: 5px; }
+        .success { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+        .error { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+        .loading { background: #fff3cd; color: #856404; border: 1px solid #ffeaa7; }
+        button { padding: 10px 20px; margin: 5px; background: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer; }
+        button:hover { background: #0056b3; }
+        input { padding: 10px; margin: 5px; width: 300px; border: 1px solid #ddd; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <h1>Chat API Test</h1>
+    
+    <div>
+        <input type="text" id="testMessage" placeholder="Enter test message" value="Hello, how are you?">
+        <button onclick="testChatAPI()">Test Chat API</button>
+        <button onclick="testMultipleMessages()">Test Multiple Messages</button>
+    </div>
+    
+    <div id="results"></div>
+
+    <script>
+        async function testChatAPI() {
+            const message = document.getElementById('testMessage').value;
+            const resultsDiv = document.getElementById('results');
+            
+            if (!message) {
+                alert('Please enter a message');
+                return;
+            }
+            
+            // Show loading
+            resultsDiv.innerHTML += '<div class="test-result loading">Testing message: "' + message + '"...</div>';
+            
+            try {
+                const response = await fetch('api/ai/chat-working.php', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        message: message,
+                        session_id: 'test_session_' + Date.now()
+                    })
+                });
+                
+                const data = await response.json();
+                
+                if (data.success) {
+                    resultsDiv.innerHTML += '<div class="test-result success">' +
+                        '<strong>✓ Success!</strong><br>' +
+                        '<strong>Response:</strong> ' + data.response + '<br>' +
+                        '<strong>Intent:</strong> ' + data.intent + '<br>' +
+                        '<strong>Confidence:</strong> ' + data.confidence + '<br>' +
+                        '<strong>Response Time:</strong> ' + data.response_time + 'ms' +
+                        '</div>';
+                } else {
+                    resultsDiv.innerHTML += '<div class="test-result error">' +
+                        '<strong>✗ API Error:</strong> ' + (data.error || 'Unknown error') +
+                        '</div>';
+                }
+                
+            } catch (error) {
+                resultsDiv.innerHTML += '<div class="test-result error">' +
+                    '<strong>✗ Network Error:</strong> ' + error.message +
+                    '</div>';
+            }
+        }
+        
+        async function testMultipleMessages() {
+            const testMessages = [
+                'Hello',
+                'What products do you have?',
+                'How can I track my order?',
+                'Payment help',
+                'Goodbye'
+            ];
+            
+            const resultsDiv = document.getElementById('results');
+            resultsDiv.innerHTML = '<h2>Testing Multiple Messages...</h2>';
+            
+            for (const message of testMessages) {
+                document.getElementById('testMessage').value = message;
+                await testChatAPI();
+                await new Promise(resolve => setTimeout(resolve, 1000)); // Wait 1 second between tests
+            }
+            
+            resultsDiv.innerHTML += '<div class="test-result success"><strong>✓ All tests completed!</strong></div>';
+        }
+        
+        // Test on page load
+        window.onload = function() {
+            document.getElementById('results').innerHTML = '<div class="test-result loading">Ready to test chat API...</div>';
+        };
+    </script>
+</body>
+</html>

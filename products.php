@@ -148,6 +148,9 @@ $price_range = mysqli_fetch_assoc($result);
                         <a class="nav-link" href="faq.php">FAQ</a>
                     </li>
                     <li class="nav-item">
+                        <a class="nav-link" href="chat.php">AI Chat</a>
+                    </li>
+                    <li class="nav-item">
                         <a class="nav-link" href="contact.php">Contact</a>
                     </li>
                 </ul>
