@@ -232,7 +232,8 @@ while ($row = mysqli_fetch_assoc($result)) {
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/style-merged.css">
+    <link rel="stylesheet" href="assets/admin-styles.css">
 </head>
 <body>
     <!-- Admin Navigation -->
